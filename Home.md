@@ -18,4 +18,4 @@ Steering Committee:
 ## Sub-Groups
 * Biosignature Possibilities
 * Biosignature Interpretation
-* Target Stars + Systems
+* Target Stars & Systems
