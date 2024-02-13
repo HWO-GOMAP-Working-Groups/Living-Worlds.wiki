@@ -1,6 +1,5 @@
-# Welcome to the Biosignature Interpretation SG Wiki
-
-The Biosignature Interpretation SG is under the Living Worlds WG.
+The Biosignature Interpretation SG is under the Living Worlds WG. 
+[add brief description of SG here]
 
 ## Team
 
