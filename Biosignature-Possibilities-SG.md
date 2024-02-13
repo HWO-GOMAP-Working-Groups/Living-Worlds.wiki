@@ -1,5 +1,14 @@
-This is a running record of meeting materials and notes for the Biosignature Possibilities SG under the Living Worlds WG.
+# Welcome to the Biosignature Possibilities SG Wiki
 
-## Feb. 2024
+The Biosignature Possibilities SG is under the Living Worlds WG.
 
-TBD
+## Team
+
+Co-Chairs:
+* TBD
+* TBD
+
+GIG POC: Megan Ansdell, NASA HQ
+
+Steering Committee:
+* TBD
