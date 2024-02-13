@@ -7,3 +7,5 @@
 
 # Meetings
 * [SG Meetings: Biosignature Possibilities](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/SG-Meetings-%E2%80%90-Biosignature-Possibilities)
+* [SG Meetings: Biosignature Interpretation](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/SG-Meetings-%E2%80%90-Biosignature-Interpretation)
+* [SG Meetings: Target Stars & Systems](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/SG-Meetings-%E2%80%90-Target-Stars-&-Systems)
