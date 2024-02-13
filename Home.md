@@ -10,9 +10,9 @@ Steering Committee:
 * TBD
 
 ## Sub-Groups
-* Biosignature Possibilities
-* Biosignature Interpretation
-* Target Stars & Systems
+* [Biosignature Possibilities](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/Biosignature-Possibilities-SG)
+* [Biosignature Interpretation](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/Biosignature-Interpretation-SG)
+* [Target Stars & Systems](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/Target-Stars-&-Systems-SG)
 
 ## Meetings
 
