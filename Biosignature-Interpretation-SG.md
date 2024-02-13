@@ -1,1 +1,14 @@
-This is a running record of meeting materials and notes for the Biosignature Interpretation SG under the Living Worlds WG.
+# Welcome to the Biosignature Interpretation SG Wiki
+
+The Biosignature Interpretation SG is under the Living Worlds WG.
+
+## Team
+
+Co-Chairs:
+* TBD
+* TBD
+
+GIG POC: Megan Ansdell, NASA HQ
+
+Steering Committee:
+* TBD
