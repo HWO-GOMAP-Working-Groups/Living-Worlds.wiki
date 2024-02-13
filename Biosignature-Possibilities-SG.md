@@ -1,5 +1,3 @@
-# Welcome to the Biosignature Possibilities SG Wiki
-
 The Biosignature Possibilities SG is under the Living Worlds WG. 
 [add brief description of SG here]
 
@@ -22,5 +20,5 @@ Upcoming meetings are posted to the [HWO-GOMAP Public Calendar](https://calendar
 
 Meeting materials for the Biosignature Possibilities SG are posted below.
 
-# Feb. 2024
+### Feb. 2024
 TBD
