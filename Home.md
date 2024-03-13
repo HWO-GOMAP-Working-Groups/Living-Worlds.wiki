@@ -7,7 +7,9 @@ Co-Chairs:
 * Niki Parenteau, NASA ARC
 
 Steering Committee:
-* TBD
+* Biosignature Possibilities: Eddie Schwieterman & Sara Walker
+* Biosiganture Intrepretation: Stephanie Olson & Joshua Krissansen-Totton
+* Target Stars & Systems: Natalie Hinkel & Eric Mamajek 
 
 ## Sub-Groups
 * [Biosignature Possibilities](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/Biosignature-Possibilities-SG)
