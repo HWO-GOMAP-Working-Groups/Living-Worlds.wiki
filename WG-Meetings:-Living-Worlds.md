@@ -18,3 +18,17 @@ Will consider working group structures. How to accommodate the overlap of Biosig
 - Discussed strategies for Science Case Definition Documents & how to leverage existing/past work (e.g. HabEx, LUVOIR)
 - Discussed follow-up survey of full membership
 - Discussed setting up steering committee
+
+## Mar. 21 2024
+Attending: Giada Arney, Niki Parenteau, Eddie Schwieterman, Stephanie Olson, Josh Krissansen-Totton, Eric Mamajak, Natalie Hinkel, Courtney Dressing
+
+Topics discussed:
+- Updates from START/TAG face-to-face
+- Updated timeline
+- UV coronagraphy
+- line list gaps
+- Science Case Development Documents
+- Open Science requirements
+- Community engagement plans: workshop, seminar series 
+- Near term action items: steering group, pinging Living Worlds full team list with reminders 
+
