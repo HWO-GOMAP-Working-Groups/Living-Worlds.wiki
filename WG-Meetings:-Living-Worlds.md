@@ -20,7 +20,7 @@ Will consider working group structures. How to accommodate the overlap of Biosig
 - Discussed setting up steering committee
 
 ## Mar. 21 2024
-Attending: Giada Arney, Niki Parenteau, Eddie Schwieterman, Stephanie Olson, Josh Krissansen-Totton, Eric Mamajak, Natalie Hinkel, Courtney Dressing
+Attending: Giada Arney, Niki Parenteau, Eddie Schwieterman, Stephanie Olson, Josh Krissansen-Totton, Eric Mamajak, Natalie Hinkel, Courtney Dressing, Sara Walker
 
 Topics discussed:
 - Updates from START/TAG face-to-face
@@ -32,3 +32,12 @@ Topics discussed:
 - Community engagement plans: workshop, seminar series 
 - Near term action items: steering group, pinging Living Worlds full team list with reminders 
 
+## April 16 2024
+Attending: Giada Arney, Niki Parenteau, Eddie Schwieterman, Josh Krissansen-Totton, Eric Mamajak, Natalie Hinkel, Courtney Dressing, Kevin Fogarty, Ravi Kopparapu, Jacob Lustig-Yaeger, Sukrit Ranjan, Garamia Singh, Clara Sousa-Silva, Josh Pepper, Megan Ansdell
+
+Topics discussed:
+- Welcomed new steering committee members & introductions of members 
+- Introduced new steering committee members to the process and deliverables
+- Heard brief updates from working group chairs
+- Discussed science case development document deliverable with steering committee 
+- Discussed possible plans for AGU HWO session(s) 
