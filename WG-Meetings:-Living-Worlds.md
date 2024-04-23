@@ -42,7 +42,7 @@ Topics discussed:
 - Discussed science case development document deliverable with steering committee 
 - Discussed possible plans for AGU HWO session(s) 
 
-##April 23 2024
+## April 23 2024
 Attending: Giada Arney, Niki Parenteau, Clara Sousa-Silva, Courtney Dressing, Eddie Schwieterman, Jake Lustig-Yaeger, Josh Krissansen-Totton, Kevin Fogarty, Ravi Kopparapu, Natalie Hinkel, Stephanie Olson, Sukrit Ranjan
 
 Topics discussed:
