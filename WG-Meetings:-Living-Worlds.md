@@ -41,3 +41,21 @@ Topics discussed:
 - Heard brief updates from working group chairs
 - Discussed science case development document deliverable with steering committee 
 - Discussed possible plans for AGU HWO session(s) 
+
+##April 23 2024
+Attending: Giada Arney, Niki Parenteau, Clara Sousa-Silva, Courtney Dressing, Eddie Schwieterman, Jake Lustig-Yaeger, Josh Krissansen-Totton, Kevin Fogarty, Ravi Kopparapu, Natalie Hinkel, Stephanie Olson, Sukrit Ranjan
+
+Topics discussed:
+- Dates & plans for community kickoff meeting and first community seminars. Technical support is available from NRESS, which we will pursue. 
+- Tentative plans for workshop in summer. Primer for bio community & biosiganture knowledge base activity. GatherTown being considered as a platform.
+- HWO website plans & ideas for Living Worlds representative image.
+- General updates:
+Eddie Schwieterman described cross-cutting tasks identified by Biosignatures Possibilities SG.
+Clara Sousa-Silva notes that current gap list effort doesn't include as many pollutant gases as we might be interested in. She is continuing to collect needs. 
+Josh Krissansen-Totton commented that it makes sense to have cross-cutting group for retrievals. Still makes sense for some individual sub-tasks. 
+Natalie Hinkel noted that they met with several people yesterday as potential leads of Target Stars task forces. Five different task groups identified (draft list): stellar target lists and databases, target star high energy emission, target star properties, target star spectroscopy, target star multiplicity
+Sukrit Ranjan noted that Bioverse at UA is eager and willing to help. Also notes that he, Eddie, Clara, and Nick Wogan have been compiling gap lists, including for photochemical models. 
+Jake Lustig-Yaeger described other working group meetings, including Yields, which has met a few times. They are considering possibilities of spectral bands to conduct planet search in.
+Kevin Fogarty notes that coronagraph technology subgroup is beginning to spin up and identify thread leads.
+
+Many are attending AbSciCon. 
