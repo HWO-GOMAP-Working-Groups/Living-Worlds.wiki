@@ -12,7 +12,18 @@ Co-Chairs:
 GIG POC: Joshua Pepper, NASA HQ
 
 Steering Committee:
-* TBD
+* Tabby Boyajian
+* José Caballero
+* Laura Flagg
+* Arvind Gupta
+* Caleb Harada
+* Dan Huber
+* Sarah Peacock
+* Tyler Richey-Yowell
+* Angelle Tanner
+* Noah Tuchow
+* David Wilson
+
 
 
 ## Meetings
