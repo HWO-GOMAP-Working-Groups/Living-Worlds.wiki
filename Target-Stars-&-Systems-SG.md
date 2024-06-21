@@ -1,11 +1,13 @@
-The Target Stars & Systems SG is under the Living Worlds WG.
-[add brief description of SG here]
+The Target Stars & Systems (TSS) SG is under the Living Worlds WG.
+The TSS's goals are to assemble current knowledge of likely HWO target stars, identify knowledge gaps, consider ability of precursor and preparatory observations, contemporaneous observations with other facilities, and HWO observations to constrain important properties of host stars & systems
+
+
 
 ## Team
 
 Co-Chairs:
 * Eric Mamajek, ExEP / JPL
-* TBD
+* Natalie Hinkel, LSU
 
 GIG POC: Joshua Pepper, NASA HQ
 
