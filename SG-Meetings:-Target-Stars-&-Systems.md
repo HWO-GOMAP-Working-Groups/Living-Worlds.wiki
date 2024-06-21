@@ -1,6 +1,7 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
 ## June 17, 2024
+# Discussion on Organization and Tasks
 
 * Introduction to our working sub-group (we are under Living Worlds under START = Science, Technology, Architecture Review Team)
 * Our goal: assemble current knowledge of likely HWO target stars, identify knowledge gaps, consider ability of precursor and prep observations, contemp observations, and HWO observations 
