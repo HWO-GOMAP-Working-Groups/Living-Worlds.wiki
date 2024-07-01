@@ -1,5 +1,17 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
+## July 1, 2024
+### Introduction to Task Groups
+
+* Broke into breakout groups to meet fellow members and discuss what properties we need to know (specific to each group), why, and by when. Task leaders reported back to whole group.
+  - Lists and Databases: Two main interests: 1) Identifying target stars and properties. 2) Precursor info about properties of planets and how to prioritize targets
+  - Fundamental Properties: Ages will be key -- how well do we need to know them and what precision for what science. Mass/radius/luminosities will fall out of these determinations. Figuring out state of field for chemical abundances and exozodi dust. 
+  - High Energy: NUV/FUV/X-ray photometry and spectroscopy. Leveraging other activity indicators, optical – UV/X-ray relationships with emphasis on EUV. Flares. How do quantities change on short and long time scales, how change over stellar lifetimes. 
+  - Activity and Rotation: Activity indicators and cycles. State of the field of EPRV. Important to create hierarchy of measurements (valid reasons to collect multiple measurements though like it changes in time).
+  - Multiplicity: Potential binaries that could be observed for exoplanets. Evaluate the science value -- what unique science from binaries. Multiplicity of reference stars also important. 
+
+
+
 ## June 17, 2024
 ### Discussion on Organization and Tasks
 
