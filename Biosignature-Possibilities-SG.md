@@ -5,13 +5,11 @@ The Biosignature Possibilities SG is under the Living Worlds WG.
 ## Team
 
 Co-Chairs:
-* TBD
-* TBD
+* Edward Schwieterman
+* Sara Imari Walker
 
 GIG POC: Megan Ansdell, NASA HQ
 
-Steering Committee:
-* TBD
 
 
 ## Meetings
