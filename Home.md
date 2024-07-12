@@ -10,6 +10,13 @@ Steering Committee:
 * Biosignature Possibilities: Eddie Schwieterman & Sara Walker
 * Biosiganture Intrepretation: Stephanie Olson & Joshua Krissansen-Totton
 * Target Stars & Systems: Natalie Hinkel & Eric Mamajek 
+* Kevin Fogarty (coronagraphs)
+* Ravi Kopparapu (technosignatures) 
+* Jacob Lustig-Yaeger (spectral retrievals) 
+* Mark Moussa (AI/ML)
+* Sukrit Ranjan (origins of life)
+* Garima Singh (ground-based observing)
+* Clara Sousa-Silva (theory and lab measurement gaps) 
 
 ## Sub-Groups
 * [Biosignature Possibilities](https://github.com/HWO-GOMAP-Working-Groups/Living-Worlds/wiki/Biosignature-Possibilities-SG)
