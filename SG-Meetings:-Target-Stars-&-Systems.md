@@ -1,5 +1,17 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
+## July 15, 2024
+### Discussion on Exoplanet Yields WG, Target List, and Breakouts
+
+* Discussed current exoplanet yields estimates and prepped for meeting with Exoplanet Science Yield Working Group (ESYWG) on July 19th. 
+  - review of ExEP (can be expanded to include more that were rejected)
+  - review of HPIC (can be condensed further)
+* It was brought up that it should be noted which target properties were determined empirically vs analytically. Need to determine what is okay to approximate from known knowledge. 
+* Focus should be on what is the minimum number of parameters we need to know and what precision/accuracy do we need to know them by. 
+* SAG 22 report great start for meta data. For this group we need to know real data from large data sets that are easily accessible.
+
+
+
 ## July 1, 2024
 ### Introduction to Task Groups
 
