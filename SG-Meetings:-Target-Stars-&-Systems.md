@@ -1,5 +1,28 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
+
+## July 29, 2024
+### Review of ESYWG-TSS meeting and determining parameters/properties of stars to figure out tiers of targets
+* No Task leads meeting on August 5 and no group meeting on august 12. Natalie out Aug 19th. 
+* Reviewed ESYWG-TSS meeting 
+  - Best cut to make: where outer edge of optimistic HZ=1 λ/D for (λ = 1 um, D = 9m) (λ = 0.5 um, D = 9m safer)
+  - Could probably apply distance cut at 35 pc
+  - Don’t need worry about cut on luminosity or spectra type
+  - Don’t need worry about stellar mag, though V~ 9th is probably okay
+  - Do NOT cut binaries
+  - Parameters that ESYWG needs: RA, Dec, distance, luminosity, photometry vs wavelength (min: NUV [~300nm]-2um, desired: NUV to 2um spectra), angular diameter, mass (rough OK), nearby objects for stray light calculations (min: sep & dmag of binaries at any epoch, desired: list of top ~10 nearby objects in 2040 w/photometry vs λ)
+  - Cutting on V mag ≥ 9 and distance < 35pc = ~1940 stars
+  - They would also like ages, but know it’s hard.
+  - Basically they want as many stars as possible.
+  - Document everything! Discussion of target list pipelines vs hand-curated, argument for doing both – but, in the future, it’s important to know where the TSS data comes from!
+  - Point of HZ 1 lambda/D limit  is that we’re not going to get a coronograph that reaches that so we’re reaching the very edge of what could possibly happen. Including more stars since easier to cut those out than do the work again later.
+* Goal of defining tiers is so that we do most of the work on the stars that are more likely to be observed
+  - How many tiers do we want, how to cut down 1900, what properties go into different tiers
+  - Ultimately, maybe an iterative solution between target star info and yields is the way to move forward.
+  - Note that targets without a Teff or V mag aren’t included because there is nothing to cut on.
+  - Three tiers: top (ExEP Tiers A/B), middle (potentially overlap of LUVOIR A and HABEX inputs, will come back to this in future meetings), and bottom (rest of HPIC but with giant stars removed, maybe other properties, will come back to this in future meetings)
+  - May want to include more K stars in top tier as ESYWG calculations showed they were prevalent in results
+
 ## July 15, 2024
 ### Discussion on Exoplanet Yields WG, Target List, and Breakouts
 
