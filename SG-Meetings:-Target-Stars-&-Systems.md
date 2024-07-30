@@ -3,7 +3,7 @@ This is a running record of meeting agendas and notes for the Target Stars & Sys
 
 ## July 29, 2024
 ### Review of ESYWG-TSS meeting and determining parameters/properties of stars to figure out tiers of targets
-* No Task leads meeting on August 5 and no group meeting on august 12. Natalie out Aug 19th. 
+* No Task leads meeting on August 5 and no group meeting on August 12. Natalie out Aug 19th. 
 * Reviewed ESYWG-TSS meeting 
   - Best cut to make: where outer edge of optimistic HZ=1 λ/D for (λ = 1 um, D = 9m) (λ = 0.5 um, D = 9m safer)
   - Could probably apply distance cut at 35 pc
