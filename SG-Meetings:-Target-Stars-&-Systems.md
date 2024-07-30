@@ -15,7 +15,7 @@ This is a running record of meeting agendas and notes for the Target Stars & Sys
   - They would also like ages, but know it’s hard.
   - Basically they want as many stars as possible.
   - Document everything! Discussion of target list pipelines vs hand-curated, argument for doing both – but, in the future, it’s important to know where the TSS data comes from!
-  - Point of HZ 1 lambda/D limit  is that we’re not going to get a coronograph that reaches that so we’re reaching the very edge of what could possibly happen. Including more stars since easier to cut those out than do the work again later.
+
 * Goal of defining tiers is so that we do most of the work on the stars that are more likely to be observed
   - How many tiers do we want, how to cut down 1900, what properties go into different tiers
   - Ultimately, maybe an iterative solution between target star info and yields is the way to move forward.
