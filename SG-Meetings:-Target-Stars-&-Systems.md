@@ -1,6 +1,6 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
-## We are on a break while we figure out a new schedule for fall. 
+## We are on a break while we figure out a new schedule for fall. Task Group Meetings are still ongoing.
 
 ## July 29, 2024
 ### Review of ESYWG-TSS meeting and determining parameters/properties of stars to figure out tiers of targets
