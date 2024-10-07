@@ -1,6 +1,39 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
-## We are on a break while we figure out a new schedule for fall. Task Group Meetings are still ongoing.
+## The TSS has group meetings the first Monday of the month, from 12-1pm ET / 9-10am PT. 
+
+## October 7, 2024
+### Updates from Task Groups 
+* Leadership is interested in updates from the group early next year. Looking for input on the state of the field, what is known about HWO target stars, and where the major gaps are. We are planning for a white paper. Starting a draft soon. 
+* EPRV not being done by either us or demographics. Anticipated mass and orbit measurements for planets around nearby stars. We’re going to take this on and make a new task group with Arvind Gupta as lead. Looking for folks to join. Looking for cochair. 
+* High Energy update:
+  - Collected data from 7/11 UV/X-ray observatories
+  - Most cover only ~35% of stars, 10 stars with no UV/X-ray data at all
+  - Still need to account for target overlap and quality
+* Multiplicity
+  - X-match with Gaia, K dwarfs (d<50 pc) and M (d<25 pc)
+  - Washington Double Star, Gaia, literature analysis of all stars d < 10 pc and 2200 Carmencita M dwarfs
+  - Goals: compilation of all multiple HPIC systems tiers 2 and 3, in depth analysis of ExEP systems (tier 1), identification of what is missing
+* Activity/Rotation
+  - Trying to collect range of parameters that aren’t measured in the same way
+  - Developing a tool to pull information for a star and cross match with whatever catalog they want
+  - Working now on understanding what’s most reliable for each parameter, making hierarchy of catalogs (but still record all values)
+* Fundamental Properties
+  - Assigned people to specific properties
+  - Goal is to fill out each property and figure out for X% and what catalog its from
+  - In some cases might not have anything on that property so figure out what might be needed to compensate for that 
+  - Separating observed vs derived
+* Databases:
+  - Focusing recently on determining Tiers
+  - Tier 3: HPIC ~13,000
+  - Tier 2: developing medium sized likely to be selected ~800 mixed from yield studies
+  - Tier 1: best target for exo earth detection and characterization, ExEP A/B (+ a few others?) ~300 maybe
+  - Need to cross-match HPIC and ExoCat
+* ExoPAG: next upcoming meeting at AAS with two-day advanced meeting. TSS invited to give an update to summarize results of what we’re putting together now. Direct chance to communicate big ideas to NASA, so as you’re putting together results keep an eye out for what can be communicated in a slide or two. 
+* Leadership waiting until after AAS and after the science cases are in to work with SG leads on publications, but other individual publications can get submitted whenever. 
+  - ApJ or JATIS
+* Know Thy Star 2 : Feb 3-7 
+
 
 ## July 29, 2024
 ### Review of ESYWG-TSS meeting and determining parameters/properties of stars to figure out tiers of targets
