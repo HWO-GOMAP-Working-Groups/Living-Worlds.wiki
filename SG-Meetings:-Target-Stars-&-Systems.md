@@ -2,6 +2,44 @@ This is a running record of meeting agendas and notes for the Target Stars & Sys
 
 ## The TSS has group meetings the first Monday of the month, from 12-1pm ET / 9-10am PT. 
 
+
+## November 4, 2024
+### Updates to Timeline and from Task Groups
+* Working groups are being expanded until June; however, our deliverables are still due by December 20
+* We will be working on a TSS report due in February 
+* Rest of the time can be spent putting together task group deliverables (e.g. paper, proposal)
+* Catalogs and Databases update:
+  – Tier 2 was constructed from 3 sets of yield outputs with different architectures.
+  – Selecting the top 90% from the exosims list, so cutting out some. 
+  – Gives a manageable sample size of 659 stars for Tier 2. Might make an addendum to Tier 2 in order to deal with binarity which was probably done too simply, might designate that Tier 2b.
+* Fundamental Properties:
+  – It was decided amongst the task group which fundamental properties were the most important. 
+  - People were assigned these properties and were asked to get a sense of the state of the field, namely where the properties were, for what stars, etc. 
+  - They presented the state of the field to the rest of the task group
+  – Everyone will begin compiling the data per the recommendations.
+* Activity and Rotation:
+  – Put together a list of activity parameters and their usage. Some of this was to be input for the high energy group, especially the short term.
+– Not focusing on m-dwarfs mostly because this isn’t necessarily the focus of HWO. But there is no comprehensive catalog for activity for FGK-type stars – big gap there
+– Internal deadline to cross match the catalogs that they have by Nov 15 and then will put them together by early december. There will be a catalog with multiple measurements and a default choice so that others can make other decisions. 
+– General findings for future work – some of the RV properties are not consistently calibrated – which is not something that can be done within the next couple of months. But what they produce will be available down the line. They also went for single measurements as opposed to time series (which they might average) – a lot of the individual nature of the stars will not be cataloged as a result. Activity cycles are the biggest data cycles.
+– Deliverable: They will have a catalog and publish on that, lead by Tara and Arvind. Not sure how long it will take to cross-matched catalogs 
+* High Energy Emission:
+  – Filling out the different tiers – gathering the available data and assessing their quality, done with Tier 1. 
+  – Won’t be assessing the quality for Tier 2, but mostly seeing if it exists in an archive somewhere.
+  – Tier 3 is done because ESYWG needed that as an input. So they used the PHOENIX models.
+  – Future work: Why don’t so many stars have X-ray or UV measurements? Biases from the observatories? Which stars have full datasets or just one of the other, are there any biases? How representative are the targets that have X-ray and UV measurements, contextualize it against all of the stars. The goal is to have all of that before the end of the year.
+  – Plan for next year is to submit proposals to get as much data as possible. Also write an individual paper for the task group.
+* Multiplicity:
+  – Have formed the giant spreadsheet for multiplicity split between different areas. 
+  – Planning on doing a Gaia crossmatch – at first with Tier 1 and then eventually Tier 3: Rv error, RUWE, binarity, etc. Although a lot of the stars will not have Gaia data because they are so bright. One of the goals of the Gaia crossmatch are to figure out how to proper motion correct within 1-2 arcmin, to see if there might be any issues and if there are, they will be flagged.
+  – Looking at the WDS stars (kind of done with Tier 1) and they need to chat about what should be done for Tier 2 or 3. If there is orbital information, that will also be imported.
+  – For HWO they need the potential stellar companions.
+  – About 30ish more systems in addition to the ExEP list that were removed because they were short-separation binaries.
+  – The state of the art is that they need orbits to excellent precision.
+  – In terms of deliverables, they have put in a few proposals for high resolution imaging, not sure about RV. Planning on putting a paper together sometime next year.
+
+
+
 ## October 7, 2024
 ### Updates from Task Groups 
 * Leadership is interested in updates from the group early next year. Looking for input on the state of the field, what is known about HWO target stars, and where the major gaps are. We are planning for a white paper. Starting a draft soon. 
