@@ -26,7 +26,7 @@ This is a running record of meeting agendas and notes for the Target Stars & Sys
 * High Energy Emission:
   - Filling out the different tiers – gathering the available data and assessing their quality, done with Tier 1. 
   - Won’t be assessing the quality for Tier 2, but mostly seeing if it exists in an archive somewhere.
-  - Tier 3 is done because ESYWG needed that as an input. So they used the PHOENIX models.
+  - Tier 3 is done because ESYWG needed that as an input. They used the PHOENIX models.
   - Future work: Why don’t so many stars have X-ray or UV measurements? Biases from the observatories? Which stars have full datasets or just one of the other, are there any biases? How representative are the targets that have X-ray and UV measurements, contextualize it against all of the stars. The goal is to have all of that before the end of the year.
   - Plan for next year is to submit proposals to get as much data as possible. Also write an individual paper for the task group.
 * Multiplicity:
