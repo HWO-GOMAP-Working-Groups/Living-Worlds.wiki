@@ -2,6 +2,22 @@ This is a running record of meeting agendas and notes for the Target Stars & Sys
 
 ## The TSS has group meetings the first Monday of the month, from 12-1pm ET / 9-10am PT. 
 
+## December 2, 2024
+### Final Report Information
+* June f2f spreadsheet: any updates on spreadsheet due Dec 20. Touchpoint for connecting science cases
+  - When writing report, refer back to these science cases
+* Report due February 2025, so contributions from groups due Dec 20. Will be at level of a white paper. 
+* TSS Group will continue until July 28-31 HWO science meeting 
+* Tier 2 is frozen so ready to use for the groups 
+* Task Group Updates:
+  - High Energy Emission: report draft from group by Friday, leads will finalize by Dec 20
+  - Fundamental Properties: finalize spreadsheet info by Friday, write report by next week; many properties so focusing on what data is available and report will focus on future work that needs to be done
+  - Multiplicity: writing report, leads to finish by friday and then have input from rest of the group next week
+  - Catalogs: [leads not present] 
+  - Activity: Nov 15 deadline from collective parameters, co-leads meeting next week to go over this and work on the report before the 20th
+  - EPRV: meeting with their team and put together an outline for a report and a plan for dividing responsibilities, planning community discussion sessions for Friday 
+* **All of the TSS group member deadlines are December 20th **
+
 
 ## November 4, 2024
 ### Updates to Timeline and from Task Groups
