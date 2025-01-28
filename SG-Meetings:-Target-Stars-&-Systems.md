@@ -1,6 +1,6 @@
 This is a running record of meeting agendas and notes for the Target Stars & Systems (TSS) SG under the Living Worlds WG.
 
-## The TSS has group meetings the first Monday of the month, from 12-1pm ET / 9-10am PT. 
+## We are on break for winter. We will resume in the early spring. 
 
 ## December 2, 2024
 ### Final Report Information
